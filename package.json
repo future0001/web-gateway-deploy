@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2"},"description":"Express front proxy for xray VLESS+WS on Enzonic Deploy (server mode)","engines":{"node":">=18"},"main":"server.js","name":"web-gateway-deploy","private":true,"scripts":{"build":"node build.js","start":"node server.js"},"version":"1.0.0"}
